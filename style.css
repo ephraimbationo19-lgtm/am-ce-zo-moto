@@ -1,0 +1,224 @@
+/* Am-Ce-Zo Moto — maquette. Palette extraite du logo : orange #e08000, navy #000080, rouge #e00000. */
+
+:root {
+  --brand-orange: #e08000;
+  --brand-orange-dark: #b86600;
+  --brand-navy: #000080;
+  --ink: #141414;
+  --muted: #555;
+  --bg: #ffffff;
+  --bg-alt: #f4f5f7;
+  --border: #e0e2e6;
+  --radius: 10px;
+  --space: 1rem;
+  --maxw: 1100px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--bg);
+  line-height: 1.6;
+  min-width: 320px;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--brand-navy); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--brand-orange); outline-offset: 2px; }
+
+/* ---------- bandeau maquette ---------- */
+.draft-banner {
+  background: #fff3cd;
+  color: #664d03;
+  border-bottom: 1px solid #ffe69c;
+  text-align: center;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
+}
+
+/* ---------- header ---------- */
+.site-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 1;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  color: var(--brand-navy);
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.brand-logo { width: 44px; height: 44px; border-radius: 50%; }
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.nav-list a { text-decoration: none; color: var(--ink); font-weight: 500; }
+.nav-list a:hover { color: var(--brand-orange-dark); }
+
+.header-cta { margin-left: auto; }
+
+/* ---------- boutons ---------- */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+  min-height: 44px;
+  text-align: center;
+}
+
+.btn-primary { background: var(--brand-orange); border-color: var(--brand-orange); color: #111; }
+.btn-primary:hover { background: var(--brand-orange-dark); border-color: var(--brand-orange-dark); color: #fff; }
+.btn-secondary { background: transparent; border-color: var(--brand-navy); color: var(--brand-navy); }
+.btn-secondary:hover { background: var(--brand-navy); color: #fff; }
+
+/* ---------- hero ---------- */
+.hero {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--brand-orange-dark);
+  margin: 0 0 0.5rem;
+}
+
+h1 { font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1.15; margin: 0 0 1rem; }
+
+.hero-sub { color: var(--muted); margin: 0 0 1.5rem; max-width: 46ch; }
+.hero-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.hero > * { min-width: 0; }
+.hero-media img { margin: 0 auto; max-width: 420px; width: 100%; }
+
+/* ---------- screen reader only ---------- */
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- sections ---------- */
+.section { max-width: var(--maxw); margin: 0 auto; padding: 3rem 1rem; }
+.section-alt { background: var(--bg-alt); max-width: none; }
+.section-alt > * { max-width: var(--maxw); margin-left: auto; margin-right: auto; }
+
+h2 { font-size: clamp(1.4rem, 4vw, 2rem); margin: 0 0 1rem; }
+.section-intro { color: var(--muted); margin: 0 0 2rem; max-width: 60ch; }
+
+/* ---------- catalogue ---------- */
+.moto-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.moto-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.moto-card img { background: #fff; border-radius: 8px; aspect-ratio: 1; object-fit: contain; width: 100%; }
+.moto-card h3 { margin: 0; font-size: 1.15rem; }
+.moto-card .btn { margin-top: auto; }
+.moto-price { margin: 0; font-weight: 700; }
+.price-note { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
+
+/* ---------- features ---------- */
+.features {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.features li {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.features h3 { margin: 0 0 0.4rem; font-size: 1.05rem; color: var(--brand-navy); }
+.features p { margin: 0; color: var(--muted); }
+
+/* ---------- contact ---------- */
+.contact-list { list-style: none; margin: 1rem 0; padding: 0; display: flex; gap: 0.75rem; flex-wrap: wrap; }
+.contact-address { font-style: normal; color: var(--muted); }
+
+/* ---------- footer ---------- */
+.site-footer { background: var(--brand-navy); color: #fff; padding: 2rem 1rem 1.5rem; }
+.footer-inner { max-width: var(--maxw); margin: 0 auto; display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.site-footer a { color: #fff; }
+.footer-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.footer-legal { max-width: var(--maxw); margin: 1.5rem auto 0; font-size: 0.85rem; color: #c9cdf2; }
+
+/* ---------- responsive ---------- */
+@media (min-width: 640px) {
+  .moto-grid { grid-template-columns: repeat(2, 1fr); }
+  .features { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 900px) {
+  .hero { grid-template-columns: 1.1fr 1fr; padding-top: 4rem; padding-bottom: 4rem; }
+  .moto-grid { grid-template-columns: repeat(4, 1fr); }
+}
+
+@media (max-width: 639px) {
+  .site-header { position: static; }
+  .header-cta { margin-left: 0; }
+  .nav-list { width: 100%; order: 3; }
+}
+
+/* ---------- mouvement ---------- */
+@media (prefers-reduced-motion: no-preference) {
+  .moto-card { transition: transform 0.15s ease, box-shadow 0.15s ease; }
+  .moto-card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08); }
+}
