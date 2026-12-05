@@ -167,6 +167,7 @@ h2 { font-size: clamp(1.4rem, 4vw, 2rem); margin: 0 0 1rem; }
 .moto-card h3 { margin: 0; font-size: 1.15rem; }
 .moto-card .btn { margin-top: auto; }
 .moto-price { margin: 0; font-weight: 700; }
+.price-est-disclaimer { margin-top: 1.25rem; font-size: 0.85rem; }
 .price-note { font-weight: 400; color: var(--muted); font-size: 0.85rem; }
 
 /* ---------- features ---------- */
